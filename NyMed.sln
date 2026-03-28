@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NyMed", "NyMed.csproj", "{638E1177-8B7D-41E5-ADD7-BD435A1416AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{638E1177-8B7D-41E5-ADD7-BD435A1416AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{638E1177-8B7D-41E5-ADD7-BD435A1416AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{638E1177-8B7D-41E5-ADD7-BD435A1416AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{638E1177-8B7D-41E5-ADD7-BD435A1416AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7B5EC493-8443-4416-A0AA-181BC5621CB6}
+	EndGlobalSection
+EndGlobal
